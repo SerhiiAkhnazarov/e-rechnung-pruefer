@@ -6,8 +6,8 @@
   "license": "EUPL-1.2",
   "devDependencies": {
     "esbuild": "0.28.2",
-    "fast-check": "4.10.2",
-    "pdfjs-dist": "6.4.299",
-    "playwright": "1.64.1"
+    "fast-check": "4.11.0",
+    "pdfjs-dist": "6.5.438",
+    "playwright": "1.65.1"
   }
 }
