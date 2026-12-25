@@ -1,5 +1,5 @@
 #!/bin/sh
-# build-oracle-xsl.sh — compiles the Peppol BIS Billing 3.0 and the Factur-X / ZUGFeRD (ZF_250)
+# build-oracle-xsl.sh — compiles the Peppol BIS Billing 3.0 and the Factur-X / ZUGFeRD (ZF_260)
 # Schematron sources with the ISO Schematron XSLT2 skeleton (phax/ph-schematron, 20100710-xslt2:
 # iso_dsdl_include -> iso_abstract_expand -> iso_svrl_for_xslt2) exactly as
 # test/kosit-reference/build-xrechnung-xsl.sh does for XRechnung. The resulting XSLTs are the Saxon
@@ -22,7 +22,7 @@ PEPPOL_DIR="${PEPPOL_DIR:-$EXT/peppol-bis-invoice-3}"
 MUSTANG_DIR="${MUSTANG_DIR:-$EXT/mustangproject}"
 PH_SCHEMATRON_DIR="${PH_SCHEMATRON_DIR:-$EXT/ph-schematron}"
 SK="$PH_SCHEMATRON_DIR/ph-schematron-isosch/src/main/resources/external/schematron/20100710-xslt2"
-ZF="$MUSTANG_DIR/validator/src/main/resources/schematron/ZF_250"
+ZF="$MUSTANG_DIR/validator/src/main/resources/schematron/ZF_260"
 for f in "$SAXON_JAR" "$SK/iso_svrl_for_xslt2.xsl" "$PEPPOL_DIR/rules/sch/PEPPOL-EN16931-UBL.sch" "$ZF/FACTUR-X_EN16931.sch"; do
   [ -e "$f" ] || { echo "missing: $f" >&2; exit 1; }
 done

@@ -28,7 +28,7 @@ Commit bzw. die SHA-256 jeder Quelle (`build/STANDARDS_MANIFEST.json`, geprüft 
 | CEN eInvoicing-EN16931 (Regeln) | validation-1.3.16 | validation-1.3.17 | EUPL-1.2 | aktiv | 1.3.17 bewusst noch nicht übernommen: die KoSIT-Konfiguration v2026-08-31 verlangt 1.3.16 (Gleichstand mit dem offiziellen Validator) |
 | KoSIT xrechnung-schematron | v2.6.0 | v2.6.0 | Apache-2.0 | aktiv | aktuell |
 | KoSIT validator-configuration-xrechnung | v2026-08-31 | v2026-08-31 | Apache-2.0 | aktiv | aktuell |
-| Factur-X / ZUGFeRD (über Mustangproject) | ZF 2.5.2 / Factur-X 1.09.2 (`c1618af86e68`) | core-2.26.0 + Hauptzweig | Apache-2.0 | aktiv | Regeln und Schemata der aktuellen Spezifikation |
+| Factur-X / ZUGFeRD (über Mustangproject) | ZF 2.6 / Factur-X 1.10.0 (`41bbf47dcd72`) | core-2.27.0 | Apache-2.0 | aktiv | Regeln und Schemata der aktuellen Spezifikation |
 | OASIS UBL 2.1 (Schemata) | os-UBL-2.1 | neuere OASIS-Fassungen | OASIS IPR | – | von XRechnung und EN 16931 verlangt (2.1); keine Aktualisierung vorgesehen |
 | UN/CEFACT CII D16B (Schemata) | D16B | – | UN/CEFACT | – | von EN 16931 verlangt |
 | KoSIT xrechnung-visualization (Pfade der Geschäftsbegriffe) | v2026-08-31 | v2026-10-13 | Apache-2.0 | aktiv | v2026-10-13 behebt Skriptinjektion in der HTML-Ansicht von KoSIT; die verwendeten Stylesheets sind unverändert, die Ansicht ist nicht enthalten (geprüft, `build/drift-acknowledged.json`) |

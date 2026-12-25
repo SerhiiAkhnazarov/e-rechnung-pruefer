@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /*
- * run-facturx-xsd-tests.cjs — src/xsd-validator.js with the Factur-X / ZUGFeRD ZF_250 profile models
+ * run-facturx-xsd-tests.cjs — src/xsd-validator.js with the Factur-X / ZUGFeRD ZF_260 profile models
  * (build/xsd/FACTUR-X-<PROFILE>.json, compiled by tools/compile-xsd.cjs from the Mustangproject copies
  * of the FNFE-MPE/FeRD XSDs) against JDK Xerces (test/xsd-oracle/run-facturx-xsd-oracle.sh, --schema
  * mode): for every profile and every CII corpus document the VERDICT must be identical (exit code 1
@@ -33,7 +33,7 @@ function load(file) {
   return docs.get(file);
 }
 const xercesCode = (e) => { const m = /^([A-Za-z][A-Za-z0-9.-]*?)(?=:)/.exec(e.message); return m ? m[1] : '?'; };
-out('Factur-X/ZUGFeRD ZF_250 XSD models: src/xsd-validator.js vs JDK Xerces — verdict and error-code comparison');
+out('Factur-X/ZUGFeRD ZF_260 XSD models: src/xsd-validator.js vs JDK Xerces — verdict and error-code comparison');
 let tDocs = 0, tSame = 0, tMis = 0, tMs = 0, tVerdictMis = 0, tKnownCode = 0, tOtherCode = 0;
 const mismatches = [];
 for (const p of PROFILES) {

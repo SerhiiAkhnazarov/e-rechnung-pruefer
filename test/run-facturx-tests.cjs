@@ -2,7 +2,7 @@
 /*
  * run-facturx-tests.cjs — the ZUGFeRD corpus (github.com/ZUGFeRD/corpus; XML files and the invoice XML
  * embedded in the PDFs, materialised by test/build-corpus.cjs --zugferd into build/corpus/zugferd-cii)
- * against the Factur-X / ZUGFeRD ZF_250 rule sets, grouped by profile.
+ * against the Factur-X / ZUGFeRD ZF_260 rule sets, grouped by profile.
  *
  * Profile selection: GuidelineSpecifiedDocumentContextParameter/ram:ID looked up in build/rulesets.json
  * (CII section, first match wins). For each document: XML Schema of the profile (src/xsd-validator.js,

@@ -141,7 +141,7 @@ const build = {
     { name: 'EN 16931 – CEN-Schematron', version: '1.3.16', detail: 'UBL 2.1 und CII D16B, Codelisten; Commit ' + c8(cen), licence: 'EUPL-1.2', sha256: schemas['EN16931-UBL'].sources[0].sha256 },
     { name: 'XRechnung-Schematron (KoSIT)', version: scenarios.properties['xr.schematron.version.full'] + ' (XRechnung ' + scenarios.properties['xrechnung.version'] + ')', detail: 'inkl. der von der KoSIT übernommenen Peppol-Regeln; Commit ' + c8(xr), licence: 'Apache-2.0', sha256: (xr.merged && xr.merged[0] && xr.merged[0].sha256) || null },
     { name: 'KoSIT Validator-Konfiguration XRechnung', version: scenarios.properties['validator.configuration.version.full'], detail: 'Szenarien, XML-Schemata, Fehlerstufen (customLevel), Bewertung; Commit ' + c8(cfg), licence: 'Apache-2.0', sha256: scenarios.source.sha256 },
-    { name: 'Factur-X / ZUGFeRD', version: 'Factur-X 1.09.2 / ZUGFeRD 2.5.2', detail: 'Profile MINIMUM, BASIC WL, BASIC, EN 16931, EXTENDED: Schematron, Codelisten, XML-Schemata (FNFE-MPE / FeRD, über Mustangproject Commit ' + c8(mus) + ')', licence: 'Apache-2.0 (FeRD: technische Artefakte)', sha256: schemas['FACTUR-X-EN16931'] ? schemas['FACTUR-X-EN16931'].sources[0].sha256 : null },
+    { name: 'Factur-X / ZUGFeRD', version: 'Factur-X 1.10.0 / ZUGFeRD 2.6', detail: 'Profile MINIMUM, BASIC WL, BASIC, EN 16931, EXTENDED: Schematron, Codelisten, XML-Schemata (FNFE-MPE / FeRD, über Mustangproject Commit ' + c8(mus) + ')', licence: 'Apache-2.0 (FeRD: technische Artefakte)', sha256: schemas['FACTUR-X-EN16931'] ? schemas['FACTUR-X-EN16931'].sources[0].sha256 : null },
     { name: 'OASIS UBL 2.1 – XML-Schemata', version: 'os-UBL-2.1 (2013-11-04)', detail: 'Variante xsdrt wie im KoSIT-Build; über phax/ph-ubl Commit ' + c8(ubl), licence: 'OASIS-Hinweis (siehe Lizenzen)', sha256: xsd['UBL-Invoice-2.1'] ? xsd['UBL-Invoice-2.1'].sources[0].sha256 : null },
     { name: 'UN/CEFACT Cross Industry Invoice – XML-Schemata', version: 'D16B (100pD16B, „uncoupled“)', detail: 'über phax/ph-cii Commit ' + c8(cii), licence: 'UN/CEFACT-Hinweis (siehe Lizenzen)', sha256: xsd['CII-D16B'] ? xsd['CII-D16B'].sources[0].sha256 : null },
     { name: 'Peppol BIS Billing 3.0 (vollständig)', version: '3.0.21', detail: 'nicht eingebettet (keine Weitergabelizenz) – vom Benutzer zu laden; geprüfte Fassung: Commit ' + c8(pep), licence: 'OpenPeppol AISBL', sha256: importable['PEPPOL-UBL'].sha256 },
@@ -215,7 +215,7 @@ const parts = {
   '/*__BUILD__*/': safeJson(build),
   '/*__APP__*/': safeJs(read('src/app.js'), 'app.js'),
   '__VERSION__': VERSION,
-  '__RULES_DATE__': 'CEN 1.3.16 · XRechnung ' + scenarios.properties['xrechnung.version'] + ' (KoSIT ' + scenarios.properties['validator.configuration.version.full'] + ') · Factur-X 1.09.2 / ZUGFeRD 2.5.2',
+  '__RULES_DATE__': 'CEN 1.3.16 · XRechnung ' + scenarios.properties['xrechnung.version'] + ' (KoSIT ' + scenarios.properties['validator.configuration.version.full'] + ') · Factur-X 1.10.0 / ZUGFeRD 2.6',
   '__IMPRESSUM__': impressumHtml,
 };
 // the build note (window.PRUEFER_BUILD: version, date, fingerprint, verification status) is inserted last;

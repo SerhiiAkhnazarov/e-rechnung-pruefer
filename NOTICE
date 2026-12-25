@@ -31,9 +31,9 @@ A.3  KoSIT validator-configuration-xrechnung v2026-08-31,
      NOTICE (E.9).
      Modification: scenarios and error levels (customLevel) compiled to build/scenarios.json; the assessment
      of src/default-report.xsl is re-implemented in src/pruefer-core.js (2026).
-A.4  Factur-X 1.09.2 / ZUGFeRD 2.5.2 Schematron, code lists and XML schemas (FNFE-MPE / FeRD) as
+A.4  Factur-X 1.10.0 / ZUGFeRD 2.6 Schematron, code lists and XML schemas (FNFE-MPE / FeRD) as
      redistributed by Mustangproject, https://github.com/ZUGFeRD/mustangproject
-     (validator/src/main/resources/schematron/ZF_250, .../schema/ZF_250) — Apache License 2.0 (E.12) with
+     (validator/src/main/resources/schematron/ZF_260, .../schema/ZF_260) — Apache License 2.0 (E.12) with
      the Mustangproject NOTICE (E.10). FeRD: "For the use of the ZUGFeRD Technical Artifacts (Schemata and
      Schematron) the Apache 2.0 license conditions apply." Statement and DIN/CEN notice:
      legal/FERD-FACTURX-NOTICE.txt.
@@ -134,7 +134,7 @@ D. Used only for building and verification (fetched by tools/fetch-sources.cjs o
   Peppol examples and unit tests (used as test input only, not redistributed)
 
 Statement required by DIN/CEN (FeRD rights of use): Der E-Rechnung Prüfer ist eine Anwendung der
-Veröffentlichung ZUGFeRD 2.5.2 / Factur-X 1.09.2 und der Europäischen Norm EN 16931. Die Wiedergabe von
+Veröffentlichung ZUGFeRD 2.6 / Factur-X 1.10.0 und der Europäischen Norm EN 16931. Die Wiedergabe von
 Inhalten der EN 16931 erfolgt mit Erlaubnis von CEN und DIN (Inhaber der Urheberrechte).
 
 E. Licence texts and notices (verbatim copies of the files named in each heading)
@@ -380,7 +380,7 @@ Coordination Office for IT-Standards (http://www.xoev.de/).
 
 ====================================================================================================
 E.10  Mustangproject — NOTICE
-Source: https://github.com/ZUGFeRD/mustangproject, file NOTICE at commit c1618af86e687eb8c55f476d7b17575c6f99e3ca (SHA-256 9225d07c21aa4a404ac53372f04c9945b8e1e0d47f466036d27a09527373c6cf)
+Source: https://github.com/ZUGFeRD/mustangproject, file NOTICE at commit 41bbf47dcd72590bb01e8308ae3defaeb8134d64 (SHA-256 9225d07c21aa4a404ac53372f04c9945b8e1e0d47f466036d27a09527373c6cf)
 ====================================================================================================
 
 Mustangproject

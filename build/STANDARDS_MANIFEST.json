@@ -1,5 +1,5 @@
 {
-  "generated": "2026-10-21T17:38:56.328Z",
+  "generated": "2026-12-25T06:48:45.302Z",
   "generator": "tools/make-manifest.cjs",
   "sources": {
     "CEN eInvoicing-EN16931 (validation artefacts 1.3.16)": {
@@ -344,171 +344,171 @@
         }
       ]
     },
-    "Mustangproject (\"ZF_250\" = Factur-X 1.09.2 / ZUGFeRD 2.5.2 Schematron, code DBs and XSDs)": {
+    "Mustangproject (\"ZF_260\" = Factur-X 1.10.0 / ZUGFeRD 2.6 Schematron, code DBs and XSDs)": {
       "path": "mustangproject",
       "remote": "https://github.com/ZUGFeRD/mustangproject.git",
-      "commit": "c1618af86e687eb8c55f476d7b17575c6f99e3ca",
-      "describe": "core-2.26.0-59-gc1618af8",
-      "commitDate": "2026-10-16T19:51:59+02:00",
-      "licence": "Mustangproject: Apache-2.0 (LICENSE; pom.xml <licenses>; validator/README.md \"Permissive Open Source APL2, see LICENSE\"). The ZF_250 Schematron/codedb files carry only \"Factur-X release metadata Version: 1.09.2, Release date: 2026-08-04, Effective date: 2026-09-01\", the XSDs no header at all; neither the files, their directories, LICENSE nor NOTICE state licence terms of FNFE-MPE / FeRD (the publishers of the Factur-X / ZUGFeRD specification). Separate terms of FNFE-MPE/FeRD are not contained in the repository - see docs/RULESETS.md section 5.",
-      "version": "Factur-X 1.09.2 / ZUGFeRD 2.5.2 (History.md 2.25.0, 2026-08-04: \"#1216 ZUGFeRD 2.5.2 and Factur-X 1.09.2\")",
+      "commit": "41bbf47dcd72590bb01e8308ae3defaeb8134d64",
+      "describe": "core-2.27.0",
+      "commitDate": "2026-12-10T12:25:41+01:00",
+      "licence": "Mustangproject: Apache-2.0 (LICENSE; pom.xml <licenses>; validator/README.md \"Permissive Open Source APL2, see LICENSE\"). The ZF_260 Schematron/codedb files carry only \"Factur-X release metadata Version: 1.10.0, Release date: 2026-12-08, Effective date: 2027-01-04\", the XSDs no header at all; neither the files, their directories, LICENSE nor NOTICE state licence terms of FNFE-MPE / FeRD (the publishers of the Factur-X / ZUGFeRD specification). Separate terms of FNFE-MPE/FeRD are not contained in the repository - see docs/RULESETS.md section 5.",
+      "version": "Factur-X 1.10.0 / ZUGFeRD 2.6 (History.md 2.27.0: \"#1367 Support ZUGFeRD 2.6\")",
       "release": {
-        "tag": "core-2.26.0",
-        "commit": "6bf5ab9551e2bf5510c012b8b48708e32a8bded1",
-        "zf250IdenticalToPin": true,
-        "check": "git diff --stat core-2.26.0 <commit> -- validator/src/main/resources/schematron/ZF_250 validator/src/main/resources/schema/ZF_250 (empty = identical)",
-        "note": "the pinned commit is a master commit after the release; the consumed ZF_250 rule and schema files are identical to the release tag, the newer commit is pinned for the validator test sources cited by test/run-pdfa3-tests.cjs"
+        "tag": "core-2.27.0",
+        "commit": "41bbf47dcd72590bb01e8308ae3defaeb8134d64",
+        "zf260IdenticalToPin": true,
+        "check": "git diff --stat core-2.27.0 <commit> -- validator/src/main/resources/schematron/ZF_260 validator/src/main/resources/schema/ZF_260 (empty = identical)",
+        "note": "the pinned commit is the release tag itself"
       },
       "files": [
         {
-          "file": "mustangproject/validator/src/main/resources/schematron/ZF_250/FACTUR-X_BASIC-WL.sch",
-          "sha256": "c32dd6eb4ef9c3e88772726ff86aca796476b719152edd6d95aa96ddb17a63f0",
-          "bytes": 113675
+          "file": "mustangproject/validator/src/main/resources/schematron/ZF_260/FACTUR-X_BASIC-WL.sch",
+          "sha256": "ee26f481ad22cb3000e2013996188f9280d91605a028887d084ccd94737b2f2e",
+          "bytes": 120275
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schematron/ZF_250/FACTUR-X_BASIC-WL_codedb.xml",
-          "sha256": "a34cd66dda00a9260368fa02dad97e966ded1c1ad100787a5318074328d20abb",
-          "bytes": 70633
+          "file": "mustangproject/validator/src/main/resources/schematron/ZF_260/FACTUR-X_BASIC-WL_codedb.xml",
+          "sha256": "a718bf048a47e962398ba4aad07c964593197d2057830279e89c1a86896afa88",
+          "bytes": 71878
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schematron/ZF_250/FACTUR-X_BASIC.sch",
-          "sha256": "b2a84cee0e497733bf595c435db18ba720a9f2e16f6741a972667a2f277f6bed",
-          "bytes": 179523
+          "file": "mustangproject/validator/src/main/resources/schematron/ZF_260/FACTUR-X_BASIC.sch",
+          "sha256": "474d9e7334386b406a170dc77d144995fab5c0c94a4123c847045e928c22ba7b",
+          "bytes": 188858
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schematron/ZF_250/FACTUR-X_BASIC_codedb.xml",
-          "sha256": "a150b48359a72e1c1629edddb147d5133aabd03adb6ce8b3d287d0c2a6936d21",
-          "bytes": 151391
+          "file": "mustangproject/validator/src/main/resources/schematron/ZF_260/FACTUR-X_BASIC_codedb.xml",
+          "sha256": "3ccec3d440cd5ccb8727d62895ba3ce2c5e6ec9a7ae5aab7e98a927bb877091c",
+          "bytes": 152732
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schematron/ZF_250/FACTUR-X_EN16931.sch",
-          "sha256": "ef8c8380b499d1267b2dcf1fa709b45631a77d6d5f220c6cc2ade2fdade59473",
-          "bytes": 223660
+          "file": "mustangproject/validator/src/main/resources/schematron/ZF_260/FACTUR-X_EN16931.sch",
+          "sha256": "22088f366813d17404baebdf2472e35e2db230cf59d5516e9ad6d2a1d3bbc564",
+          "bytes": 237694
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schematron/ZF_250/FACTUR-X_EN16931_codedb.xml",
-          "sha256": "70339a41d71b02bb97683f8eea04acbd764e077a88a446b32860d89c3351b62f",
-          "bytes": 182828
+          "file": "mustangproject/validator/src/main/resources/schematron/ZF_260/FACTUR-X_EN16931_codedb.xml",
+          "sha256": "d4b3920ff3408d5501d68ec3d4c88c53627a2e714fcf0ef18cefbfc7e6f56de9",
+          "bytes": 186054
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schematron/ZF_250/FACTUR-X_EXTENDED.sch",
-          "sha256": "5b9039e31f86e90f1a34925e84d3fad206efa3ca5639bb98a0cefd3661d3e36a",
-          "bytes": 633844
+          "file": "mustangproject/validator/src/main/resources/schematron/ZF_260/FACTUR-X_EXTENDED.sch",
+          "sha256": "6cdc760c824258e3e2e5591438d0ac1b68697cc91450e008594baa5403e93b82",
+          "bytes": 706833
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schematron/ZF_250/FACTUR-X_EXTENDED_codedb.xml",
-          "sha256": "6e23aedbba0e3b32b3b1211d145186193215f56f755201555306c42327e75fbc",
-          "bytes": 266730
+          "file": "mustangproject/validator/src/main/resources/schematron/ZF_260/FACTUR-X_EXTENDED_codedb.xml",
+          "sha256": "72f7acfccbf484b0f3efc1f884384309250e975fec2312a921d07299a904288a",
+          "bytes": 271754
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schematron/ZF_250/FACTUR-X_MINIMUM.sch",
-          "sha256": "c570a628498e0b633a3dd66dd745653a8a2bc66fc6ee346b1971b9dc2d5f6778",
-          "bytes": 19732
+          "file": "mustangproject/validator/src/main/resources/schematron/ZF_260/FACTUR-X_MINIMUM.sch",
+          "sha256": "93c72c2e1d6f95a3b0ca58fa8a7ea253505b64902e8a75edee5219fd115f4e1b",
+          "bytes": 21184
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schematron/ZF_250/FACTUR-X_MINIMUM_codedb.xml",
-          "sha256": "5c575cf37533a12a758f08b6b9691841c1691f2af214f21e040a07ec892e1f20",
-          "bytes": 34328
+          "file": "mustangproject/validator/src/main/resources/schematron/ZF_260/FACTUR-X_MINIMUM_codedb.xml",
+          "sha256": "e72aa72b4ffaa968032e7d23153780da1c50872f7d643f84f53458d506367853",
+          "bytes": 34424
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schema/ZF_250/BASIC-WL/FACTUR-X_BASICWL.xsd",
-          "sha256": "c05c6ea0d584780d4384dd58e8bf428feb6b55c6093dbbafdf5aaa43148027b7",
+          "file": "mustangproject/validator/src/main/resources/schema/ZF_260/BASIC-WL/Factur-X_BASICWL.xsd",
+          "sha256": "bd1b16fa8351165f1d9bb60b1d34fe45cb1acada22cb0f539e03e15e71a43281",
           "bytes": 1605
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schema/ZF_250/BASIC-WL/FACTUR-X_BASICWL_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd",
+          "file": "mustangproject/validator/src/main/resources/schema/ZF_260/BASIC-WL/Factur-X_BASICWL_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd",
           "sha256": "5d72dd3f0df511b2994ea41b199685f9cc538e9ce57d50c84d21988fe1455c6e",
           "bytes": 3115
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schema/ZF_250/BASIC-WL/FACTUR-X_BASICWL_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd",
-          "sha256": "39e7f67ca2747d5c5ac7823f1e5673733fc336badd137e3ba3c210c726159660",
-          "bytes": 10841
+          "file": "mustangproject/validator/src/main/resources/schema/ZF_260/BASIC-WL/Factur-X_BASICWL_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd",
+          "sha256": "d90668479139ad340030b542dec44dbb211ec96032fa447581a0551abd8e7ff0",
+          "bytes": 10855
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schema/ZF_250/BASIC-WL/FACTUR-X_BASICWL_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd",
-          "sha256": "2f4686c41172611f7fc2347a7103a12c01746da17a5f7eded53254ceeff2469f",
-          "bytes": 1724
+          "file": "mustangproject/validator/src/main/resources/schema/ZF_260/BASIC-WL/Factur-X_BASICWL_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd",
+          "sha256": "4941733b48a710e13d24e7ddf083054723d754493d85eade3f7aa48e4da72b4a",
+          "bytes": 2010
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schema/ZF_250/BASIC/FACTUR-X_BASIC.xsd",
-          "sha256": "1977cffd7303d9d155a9a6c0f5b33cbbe4fa2b17a349e1f7a1f6338bb172e077",
+          "file": "mustangproject/validator/src/main/resources/schema/ZF_260/BASIC/Factur-X_BASIC.xsd",
+          "sha256": "53186c3cd1869ea7bb2866a2a9b753a62d4744d2de01b8b3f9caddbf4be03ee3",
           "bytes": 1599
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schema/ZF_250/BASIC/FACTUR-X_BASIC_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd",
+          "file": "mustangproject/validator/src/main/resources/schema/ZF_260/BASIC/Factur-X_BASIC_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd",
           "sha256": "5d72dd3f0df511b2994ea41b199685f9cc538e9ce57d50c84d21988fe1455c6e",
           "bytes": 3115
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schema/ZF_250/BASIC/FACTUR-X_BASIC_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd",
-          "sha256": "52d30b21d11795d00cf392a1e590006c4803946335032244dc75c87736addff1",
-          "bytes": 13487
+          "file": "mustangproject/validator/src/main/resources/schema/ZF_260/BASIC/Factur-X_BASIC_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd",
+          "sha256": "a769c2bd000d5fe34e40266e1447a4b5e0a4ef15fe436eabb10ee7bb0c3cd0dc",
+          "bytes": 13501
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schema/ZF_250/BASIC/FACTUR-X_BASIC_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd",
-          "sha256": "ad32b1828200bdb0afd24fbe92fe90880bf357c6a51a9da95cddbdf593e3e35b",
-          "bytes": 1947
+          "file": "mustangproject/validator/src/main/resources/schema/ZF_260/BASIC/Factur-X_BASIC_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd",
+          "sha256": "0af0317f56fbc6bc4e110ea58627a86b15ddbf45d024501503b946948b8fd3a7",
+          "bytes": 2459
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schema/ZF_250/EN16931/FACTUR-X_EN16931.xsd",
-          "sha256": "86954590e493fe18d109e31150c2992cf8defaf9623fc91ec0c2733b91d29bb6",
+          "file": "mustangproject/validator/src/main/resources/schema/ZF_260/EN16931/Factur-X_EN16931.xsd",
+          "sha256": "d91fb434c13a342dabffbdcb39742cdbf1acbed1c1b6c2bcb7516040c91b7610",
           "bytes": 1605
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schema/ZF_250/EN16931/FACTUR-X_EN16931_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd",
+          "file": "mustangproject/validator/src/main/resources/schema/ZF_260/EN16931/Factur-X_EN16931_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd",
           "sha256": "4bd1753b1f078ecc50468ec90e505a63a72c6c1f2449a893f37c72a2e933fe04",
           "bytes": 3391
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schema/ZF_250/EN16931/FACTUR-X_EN16931_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd",
-          "sha256": "2ed31df26f78f5812b0fa66d90c20aef404abba5eafa96da985d5318dbb67770",
-          "bytes": 17742
+          "file": "mustangproject/validator/src/main/resources/schema/ZF_260/EN16931/Factur-X_EN16931_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd",
+          "sha256": "586967f5380e38f97e202d7d448485add950047a6a300360b5d6376b4384e1d5",
+          "bytes": 17756
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schema/ZF_250/EN16931/FACTUR-X_EN16931_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd",
-          "sha256": "60ee4d11da40c7ec42a4da1fb77b5d7bbffcdce42afd863fcd9da9334765315c",
-          "bytes": 2820
+          "file": "mustangproject/validator/src/main/resources/schema/ZF_260/EN16931/Factur-X_EN16931_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd",
+          "sha256": "1c27eb07db18c2db4fcd8f36c3061434e2ca708f4b17d2d124a10e2e0a9b12b8",
+          "bytes": 3461
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schema/ZF_250/EXTENDED/FACTUR-X_EXTENDED.xsd",
-          "sha256": "aaad7ecb3b8922f9293a871397deb1944aaed237b304398f935be7864165ad21",
+          "file": "mustangproject/validator/src/main/resources/schema/ZF_260/EXTENDED/Factur-X_EXTENDED.xsd",
+          "sha256": "44a8f9f92a76e796d82867effd765af58c1d74d2e199e467f125934b2ee9ff58",
           "bytes": 1608
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schema/ZF_250/EXTENDED/FACTUR-X_EXTENDED_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd",
-          "sha256": "ece13000d4f99c97ef09b909e9f8646d45415c46fd24d19d3c9b771c72ae2b34",
-          "bytes": 5232
+          "file": "mustangproject/validator/src/main/resources/schema/ZF_260/EXTENDED/Factur-X_EXTENDED_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd",
+          "sha256": "3c8f1ef3fcc277e86733d6f2ad25be321b4ab00c7a152bc02a6bd1df1292ffde",
+          "bytes": 5508
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schema/ZF_250/EXTENDED/FACTUR-X_EXTENDED_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd",
-          "sha256": "8ee345359c35354feb9a193c59b1bdf09073d7853a54cc10e7d6bd3aced0dcb3",
-          "bytes": 30011
+          "file": "mustangproject/validator/src/main/resources/schema/ZF_260/EXTENDED/Factur-X_EXTENDED_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd",
+          "sha256": "b326e1ddb02ec392ce72f7ab4845ea83c26259a3753e75fc60c343f8265c8934",
+          "bytes": 30345
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schema/ZF_250/EXTENDED/FACTUR-X_EXTENDED_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd",
-          "sha256": "c6c9f7b3f36c821999f20d7b7fff30db64112bc7b2a8f132e3d048d859855d00",
-          "bytes": 3329
+          "file": "mustangproject/validator/src/main/resources/schema/ZF_260/EXTENDED/Factur-X_EXTENDED_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd",
+          "sha256": "950ff09e68232b8b7fb2aa126ed5f249ac39bf4b62c8ec8ccb2240cb4e494e69",
+          "bytes": 4179
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schema/ZF_250/MINIMUM/FACTUR-X_MINIMUM.xsd",
-          "sha256": "fd3b2d1a850d2dcab9d5eda7749e66f6ad031c9b0a3866494d85f88012c5171c",
+          "file": "mustangproject/validator/src/main/resources/schema/ZF_260/MINIMUM/Factur-X_MINIMUM.xsd",
+          "sha256": "7330907bb3e044c1fbb5e3a5dd9daafa59366874b9d0ca16d77fab27fe140416",
           "bytes": 1605
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schema/ZF_250/MINIMUM/FACTUR-X_MINIMUM_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd",
+          "file": "mustangproject/validator/src/main/resources/schema/ZF_260/MINIMUM/Factur-X_MINIMUM_urn_un_unece_uncefact_data_standard_QualifiedDataType_100.xsd",
           "sha256": "c65c4929cb6f51d59aec498851a9026f0a915555555b1c3e5eafd99f191be5f5",
           "bytes": 1107
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schema/ZF_250/MINIMUM/FACTUR-X_MINIMUM_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd",
-          "sha256": "bfdac1ebd17d1425bffee0bdbf76bbcb93703f9884cc0db70b9a3b6b19a8ba88",
-          "bytes": 4362
+          "file": "mustangproject/validator/src/main/resources/schema/ZF_260/MINIMUM/Factur-X_MINIMUM_urn_un_unece_uncefact_data_standard_ReusableAggregateBusinessInformationEntity_100.xsd",
+          "sha256": "47a62c14fd7c28bc5eef54e14c06e5b07bda2892421b9467f904b96d53a551ea",
+          "bytes": 4376
         },
         {
-          "file": "mustangproject/validator/src/main/resources/schema/ZF_250/MINIMUM/FACTUR-X_MINIMUM_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd",
-          "sha256": "7110f93a32e20af6fbc3b8c308ec77f75be18bafca9a933584eb457a187bd539",
-          "bytes": 1291
+          "file": "mustangproject/validator/src/main/resources/schema/ZF_260/MINIMUM/Factur-X_MINIMUM_urn_un_unece_uncefact_data_standard_UnqualifiedDataType_100.xsd",
+          "sha256": "786a0464b95bd2869eead66373647b43e4f9f3ecf051c3b22f27b77c53c6b8fe",
+          "bytes": 1577
         }
       ]
     },
@@ -695,28 +695,28 @@
     },
     "FACTUR-X-BASIC-WL.json": {
       "file": "build/schemas/FACTUR-X-BASIC-WL.json",
-      "sha256": "ff51bed0689bbf8b37620a6831439b550afa4b643f01a68dda1e1620ecda41bd",
-      "bytes": 250069
+      "sha256": "b58db4681404b0131c801e302d0f57dceba4ecaf1857fe144db718aaeb3c54ec",
+      "bytes": 254048
     },
     "FACTUR-X-BASIC.json": {
       "file": "build/schemas/FACTUR-X-BASIC.json",
-      "sha256": "90f5a14af24aa10faeb49c263b9d21698db5f54bfad2200a2c54f37380a612c6",
-      "bytes": 417523
+      "sha256": "46c826a768dbe28514179632d3a9249c920cb7bdd360d53b0ef8cc63fc3bf66f",
+      "bytes": 422734
     },
     "FACTUR-X-EN16931.json": {
       "file": "build/schemas/FACTUR-X-EN16931.json",
-      "sha256": "116d3b60b9cfe64bb07e09b56e33f98b2ec7a4ade40ad03bcfae81553dbaf371",
-      "bytes": 526391
+      "sha256": "09f57ead7ef61f58b92284de33eebffbe845be4a87081c0f034bd1441b3b510e",
+      "bytes": 535888
     },
     "FACTUR-X-EXTENDED.json": {
       "file": "build/schemas/FACTUR-X-EXTENDED.json",
-      "sha256": "617402f3ff6621760e2b463906d2c9264e7c42e52cfdeb78716632ab4a155840",
-      "bytes": 1203335
+      "sha256": "49658bbf9b6f744f5f569eb5e66de9eaf9ffce4b3c14c77796e5d384603fb856",
+      "bytes": 1282272
     },
     "FACTUR-X-MINIMUM.json": {
       "file": "build/schemas/FACTUR-X-MINIMUM.json",
-      "sha256": "78b7b63e47d01c15c4d0c67f0dff6cd456c03b54bfc81470394277dd019277c5",
-      "bytes": 65505
+      "sha256": "df219a41e66b1c2158b0225220dc60cabe7ff99d18ad5868d1aa41c8cdb732d4",
+      "bytes": 66532
     },
     "XRechnung-CII.json": {
       "file": "build/schemas/XRechnung-CII.json",
@@ -735,8 +735,8 @@
     },
     "rulesets.json": {
       "file": "build/rulesets.json",
-      "sha256": "620a9c9e438740e13c0acb33b1d243e4b179fd34632958c741247cf1f3be49ae",
-      "bytes": 9565
+      "sha256": "f3c7de86911c417f2827d82e34413311571e3e32087ae63d74dbaf496f3898db",
+      "bytes": 9623
     },
     "bt-paths.json": {
       "file": "build/bt-paths.json",
@@ -755,28 +755,28 @@
     },
     "xsd/FACTUR-X-BASIC-WL.json": {
       "file": "build/xsd/FACTUR-X-BASIC-WL.json",
-      "sha256": "2d53e22ef51f7083a9f3f5fac7b35acd63d5dea4f3d69b5bedd8ab7aaecdbc7c",
-      "bytes": 11809
+      "sha256": "e4d79b7e72c52f5296e58db460bd9b6fc1a6d5da6d2e41f1582cc01664fc6462",
+      "bytes": 11921
     },
     "xsd/FACTUR-X-BASIC.json": {
       "file": "build/xsd/FACTUR-X-BASIC.json",
-      "sha256": "04579a448991c2358ad2eb425e9af8c8708c3e71d33779d542099c3be49ea452",
-      "bytes": 13169
+      "sha256": "a60edce129f998412e5a4033d08976b712d2bcbe876e3a59360a18fc77425390",
+      "bytes": 13373
     },
     "xsd/FACTUR-X-EN16931.json": {
       "file": "build/xsd/FACTUR-X-EN16931.json",
-      "sha256": "4d977561b5dc740bf532067260345f44f47cd799ca4cf833182a4758ab0ab065",
-      "bytes": 15463
+      "sha256": "b885c65ebc0fe0551220da1edf7060650bb4d841f652e9bc150faa9d7528d7b0",
+      "bytes": 15809
     },
     "xsd/FACTUR-X-EXTENDED.json": {
       "file": "build/xsd/FACTUR-X-EXTENDED.json",
-      "sha256": "6ea8a46cb9a0bcdbf7f50b9dd2070a86fe5c5822e6f98a018160d870189e4d91",
-      "bytes": 21678
+      "sha256": "251d9657c90ef780cdd6ab95a907d7618332d1dc4f622cf408c0a3de8ce125be",
+      "bytes": 22353
     },
     "xsd/FACTUR-X-MINIMUM.json": {
       "file": "build/xsd/FACTUR-X-MINIMUM.json",
-      "sha256": "7941bad2b085dd52053f15ac33b223c7b6787f1e9a8875709fd83db2c77d562c",
-      "bytes": 7934
+      "sha256": "aeedde368015ca6225a1e56bb50ab7a658707f57535e1d61c1449c1230310e37",
+      "bytes": 8046
     },
     "xsd/UBL-CreditNote-2.1.json": {
       "file": "build/xsd/UBL-CreditNote-2.1.json",

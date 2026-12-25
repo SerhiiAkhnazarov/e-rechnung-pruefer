@@ -5,7 +5,7 @@
 #   XRechnung-*   compiled from the merged KoSIT Schematron with the ISO Schematron XSLT2 skeleton
 #                 (test/kosit-reference/build-xrechnung-xsl.sh)
 #   PEPPOL-*      full Peppol BIS Billing 3.0 rules, ISO skeleton (test/build-oracle-xsl.sh)
-#   FACTUR-X-*    Factur-X / ZUGFeRD ZF_250 profiles MINIMUM, BASIC-WL, BASIC, EN16931, EXTENDED,
+#   FACTUR-X-*    Factur-X / ZUGFeRD ZF_260 profiles MINIMUM, BASIC-WL, BASIC, EN16931, EXTENDED,
 #                 ISO skeleton (test/build-oracle-xsl.sh; the codedb files lie next to the XSLT)
 #
 # Usage: sh test/run-oracle.sh <saxon-dir> <cen-repo> <oracle-xsl-dir> [--sets A,B,...] [--dirs d1,d2] [--keep]

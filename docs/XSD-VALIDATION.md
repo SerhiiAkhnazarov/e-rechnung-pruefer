@@ -211,6 +211,6 @@ Fehler eines Modells (z. B. veraltetes JSON-Format) werfen eine Exception in `cr
 * `xs:pattern` wird in JavaScript-RegExp übersetzt (Klassen-Subtraktion `[a-z-[aeiou]]` mit dem
   Flag `v`: Safari ≥ 17, Chrome ≥ 112, Firefox ≥ 116; `\p{..}` nach den Unicode-Tabellen der
   JavaScript-Engine). Die ausgelieferten Modelle enthalten **keine** Pattern-Facetten (UBL 2.1,
-  CII D16B und die ZF_250-Schemata deklarieren keine `xs:pattern`, geprüft mit `grep`); der Pfad
+  CII D16B und die ZF_260-Schemata deklarieren keine `xs:pattern`, geprüft mit `grep`); der Pfad
   wird nur vom Selbsttest-Schema ausgeübt.
 * Fehlerpositionen sind Knotenpfade, keine Zeilennummern.

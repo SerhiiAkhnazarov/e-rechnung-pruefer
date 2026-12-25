@@ -17,7 +17,7 @@ $C "$EXT/einvoicing-en16931/ubl/schematron/preprocessed/EN16931-UBL-validation-p
 $C "$EXT/einvoicing-en16931/cii/schematron/preprocessed/EN16931-CII-validation-preprocessed.sch" "$O/EN16931-CII.json" --id EN16931-CII
 $C "$EXT/xrechnung-schematron/build/schematron/ubl/XRechnung-UBL-validation.sch" "$O/XRechnung-UBL.json" --id XRechnung-UBL
 $C "$EXT/xrechnung-schematron/build/schematron/cii/XRechnung-CII-validation.sch" "$O/XRechnung-CII.json" --id XRechnung-CII
-ZF="$EXT/mustangproject/validator/src/main/resources/schematron/ZF_250"
+ZF="$EXT/mustangproject/validator/src/main/resources/schematron/ZF_260"
 for p in MINIMUM BASIC-WL BASIC EN16931 EXTENDED; do $C "$ZF/FACTUR-X_$p.sch" "$O/FACTUR-X-$p.json" --id "FACTUR-X-$p"; done
 if [ -d "$EXT/peppol-bis-invoice-3" ]; then
   $C "$EXT/peppol-bis-invoice-3/rules/sch/PEPPOL-EN16931-UBL.sch" "$O/PEPPOL-UBL.json" --id PEPPOL-UBL

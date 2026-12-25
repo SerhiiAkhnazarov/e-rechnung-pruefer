@@ -27,11 +27,11 @@ Original (Abschnitt „Nachweise“). Darüber hinaus ordnet der Prüfer jeden B
 | Schritt | Grundlage | Stand |
 |---|---|---|
 | Zeichenkodierung (BOM, Deklaration, unzulässige Bytefolgen); Dokumenttyp-Deklaration (DOCTYPE) abgewiesen wie beim KoSIT-Validator | XML 1.0 (5th ed.) Abschnitt 4.3.3 und Anhang F; KoSIT-Validator 1.6.3 (`disallow-doctype-decl`) | – |
-| XML Schema (XSD 1.0) | OASIS UBL 2.1 (Invoice, CreditNote), UN/CEFACT CII D16B, Factur-X-/ZUGFeRD-Profilschemata | UBL 2.1, CII D16B, ZF 2.5.2 |
+| XML Schema (XSD 1.0) | OASIS UBL 2.1 (Invoice, CreditNote), UN/CEFACT CII D16B, Factur-X-/ZUGFeRD-Profilschemata | UBL 2.1, CII D16B, ZF 2.6 |
 | Geschäftsregeln EN 16931 (UBL, CII, Codelisten) | CEN eInvoicing-EN16931, Schematron | validation-1.3.16 |
 | XRechnung-Regeln (inkl. der von KoSIT übernommenen Peppol-Regeln) | KoSIT xrechnung-schematron | v2.6.0 = XRechnung 3.0.2 |
 | Szenarien, Fehlerstufen (customLevel), Annahmeempfehlung | KoSIT validator-configuration-xrechnung | v2026-08-31 („Summer 2026 Bugfix“) |
-| Factur-X / ZUGFeRD (MINIMUM, BASIC WL, BASIC, EN 16931, EXTENDED) | FNFE-MPE/FeRD-Schematron und -Schemata (über Mustangproject) | Factur-X 1.09.2 / ZUGFeRD 2.5.2 |
+| Factur-X / ZUGFeRD (MINIMUM, BASIC WL, BASIC, EN 16931, EXTENDED) | FNFE-MPE/FeRD-Schematron und -Schemata (über Mustangproject) | Factur-X 1.10.0 / ZUGFeRD 2.6 |
 | Hybride PDF (ZUGFeRD/Factur-X): eingebettete XML, PDF/A-3-Container (Anhang, AF, XMP, Dateiname) | ISO 19005-3, Factur-X/ZUGFeRD-Spezifikation; `docs/PDFA3-CHECKS.md` | – |
 | Peppol BIS Billing 3.0 (vollständig) | OpenPeppol – **nicht mitgeliefert**, die offiziellen `.sch`-Dateien lädt der Nutzer selbst | geprüft: 3.0.21 |
 | Umsatzsteuerliche Einordnung jedes Befunds, Gesamturteil, Übersicht der Pflichtangaben (Deutschland) | §§ 14, 14a, 15, 22c, 27 Abs. 38 UStG, §§ 31, 33, 34a UStDV, BMF-Schreiben vom 15.10.2024 und 15.10.2025 (in Kopien gelesen) und vom 15.10.2026 (am Original geprüft), Zuordnungstabelle von KoSIT/FeRD (von der Finanzverwaltung empfohlen, BMF-Schreiben vom 15.10.2026, Rn. 8 und 9); `docs/UST-EINORDNUNG.md` | Rechtsstand 21.10.2026 |
@@ -215,7 +215,7 @@ mangels Weitergabelizenz nicht enthalten.
 Impressum (Offenlegung nach § 25 MedienG) und Datenschutzhinweise der veröffentlichten Seite: `legal/impressum.json`
 und `legal/datenschutz.txt`; in der Fußzeile der Seite und als Seiten ohne JavaScript (`impressum/`, `datenschutz/`).
 
-Der E-Rechnung Prüfer ist eine Anwendung der Veröffentlichung ZUGFeRD 2.5.2 / Factur-X 1.09.2 und der
+Der E-Rechnung Prüfer ist eine Anwendung der Veröffentlichung ZUGFeRD 2.6 / Factur-X 1.10.0 und der
 Europäischen Norm EN 16931. Die Wiedergabe von Inhalten der EN 16931 erfolgt mit Erlaubnis von CEN und
 DIN (Inhaber der Urheberrechte).
 

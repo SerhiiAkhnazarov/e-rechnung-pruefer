@@ -116,12 +116,12 @@ const sources = {
     licence: 'UN/CEFACT (UNECE) — published for free use',
     files: xsdSources(['CII-D16B.json']),
   }),
-  'Mustangproject ("ZF_250" = Factur-X 1.09.2 / ZUGFeRD 2.5.2 Schematron, code DBs and XSDs)': Object.assign(repoInfo(E('mustangproject')), {
-    licence: 'Mustangproject: Apache-2.0 (LICENSE; pom.xml <licenses>; validator/README.md "Permissive Open Source APL2, see LICENSE"). The ZF_250 Schematron/codedb files carry only "Factur-X release metadata Version: 1.09.2, Release date: 2026-08-04, Effective date: 2026-09-01", the XSDs no header at all; neither the files, their directories, LICENSE nor NOTICE state licence terms of FNFE-MPE / FeRD (the publishers of the Factur-X / ZUGFeRD specification). Separate terms of FNFE-MPE/FeRD are not contained in the repository - see docs/RULESETS.md section 5.',
-    version: 'Factur-X 1.09.2 / ZUGFeRD 2.5.2 (History.md 2.25.0, 2026-08-04: "#1216 ZUGFeRD 2.5.2 and Factur-X 1.09.2")',
-    release: (() => { const tag = 'core-2.26.0'; const d = git(E('mustangproject'), 'diff --stat ' + tag + ' HEAD -- validator/src/main/resources/schematron/ZF_250 validator/src/main/resources/schema/ZF_250');
-      return { tag, commit: git(E('mustangproject'), 'rev-list -n1 ' + tag), zf250IdenticalToPin: d === '', check: 'git diff --stat ' + tag + ' <commit> -- validator/src/main/resources/schematron/ZF_250 validator/src/main/resources/schema/ZF_250 (empty = identical)',
-        note: 'the pinned commit is a master commit after the release; the consumed ZF_250 rule and schema files are identical to the release tag, the newer commit is pinned for the validator test sources cited by test/run-pdfa3-tests.cjs' }; })(),
+  'Mustangproject ("ZF_260" = Factur-X 1.10.0 / ZUGFeRD 2.6 Schematron, code DBs and XSDs)': Object.assign(repoInfo(E('mustangproject')), {
+    licence: 'Mustangproject: Apache-2.0 (LICENSE; pom.xml <licenses>; validator/README.md "Permissive Open Source APL2, see LICENSE"). The ZF_260 Schematron/codedb files carry only "Factur-X release metadata Version: 1.10.0, Release date: 2026-12-08, Effective date: 2027-01-04", the XSDs no header at all; neither the files, their directories, LICENSE nor NOTICE state licence terms of FNFE-MPE / FeRD (the publishers of the Factur-X / ZUGFeRD specification). Separate terms of FNFE-MPE/FeRD are not contained in the repository - see docs/RULESETS.md section 5.',
+    version: 'Factur-X 1.10.0 / ZUGFeRD 2.6 (History.md 2.27.0: "#1367 Support ZUGFeRD 2.6")',
+    release: (() => { const tag = 'core-2.27.0'; const d = git(E('mustangproject'), 'diff --stat ' + tag + ' HEAD -- validator/src/main/resources/schematron/ZF_260 validator/src/main/resources/schema/ZF_260');
+      return { tag, commit: git(E('mustangproject'), 'rev-list -n1 ' + tag), zf260IdenticalToPin: d === '', check: 'git diff --stat ' + tag + ' <commit> -- validator/src/main/resources/schematron/ZF_260 validator/src/main/resources/schema/ZF_260 (empty = identical)',
+        note: 'the pinned commit is the release tag itself' }; })(),
     files: ruleSources(/^FACTUR-X-/).concat(xsdSources(fs.existsSync(path.join(root, 'build', 'xsd')) ? fs.readdirSync(path.join(root, 'build', 'xsd')).filter((f) => /^FACTUR-X-/.test(f)) : [])),
   }),
   'KoSIT xrechnung-visualization (v2026-08-31)': Object.assign(repoInfo(E('xrechnung-visualization')), {

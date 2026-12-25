@@ -1,5 +1,11 @@
 # Changelog
 
+## Unveröffentlicht
+
+- Factur-X / ZUGFeRD: Regeln, Codelisten und XML-Schemata auf **Factur-X 1.10.0 / ZUGFeRD 2.6** (gültig ab 04.01.2027)
+  aktualisiert. Von den Regeln als Warnung gekennzeichnete Meldungen erscheinen nicht mehr als Fehler. BR-CO-03 gilt
+  jetzt für das ganze Dokument. Die Regeln zu IGIC und IPSI heißen BR-IG-* und BR-IP-*.
+
 ## 0.4.0 (2026-10-21)
 
 Sicherheit – Schwachstellen gesucht und beseitigt

@@ -625,7 +625,7 @@ function main(argv) {
     const text = paths.map((p) => fs.readFileSync(p, 'utf8')).join('\n');
     if (/OASIS/.test(text) && /urn:oasis:names:specification:ubl/.test(text)) out.push({ holder: 'OASIS Open', text: legal('OASIS-NOTICE.txt') });
     if (/urn:un:unece:uncefact/.test(text)) out.push({ holder: 'UN/CEFACT', text: legal('UNCEFACT-NOTICE.txt') });
-    if (paths.some((p) => /ZF_250|FACTUR-X/i.test(p))) out.push({ holder: 'FNFE-MPE / FeRD', text: legal('FERD-FACTURX-NOTICE.txt') });
+    if (paths.some((p) => /ZF_260|FACTUR-X/i.test(p))) out.push({ holder: 'FNFE-MPE / FeRD', text: legal('FERD-FACTURX-NOTICE.txt') });
     return out;
   }
   const model = {
